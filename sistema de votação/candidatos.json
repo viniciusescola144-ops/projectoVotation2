@@ -1,0 +1,25 @@
+{
+  "historico": [
+    {
+      "data": "2026-04-20",
+      "candidatos": [
+        {
+          "Name": "lucas",
+          "Votes": 0
+        },
+        {
+          "Name": "mateus",
+          "Votes": 1
+        },
+        {
+          "Name": "joão",
+          "Votes": 0
+        },
+        {
+          "Name": "rodrigo",
+          "Votes": 2
+        }
+      ]
+    }
+  ]
+}
